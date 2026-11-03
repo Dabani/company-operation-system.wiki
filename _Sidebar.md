@@ -1,6 +1,6 @@
 **COPS User Manual**
 
-[🏠 Home](Home)
+[🏠 Home](Home) | [Francais](FR-Home)
 
 - [About this manual](About-this-manual)
 - [Welcome to COPS](Welcome-to-COPS)
