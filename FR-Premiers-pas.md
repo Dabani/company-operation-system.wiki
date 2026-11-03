@@ -1,3 +1,5 @@
+> 🌐 [English](Getting-started) · **Français**
+
 # 🚀 2. Premiers pas
 
 | En un coup d'œil | |

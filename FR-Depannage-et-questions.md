@@ -1,3 +1,5 @@
+> 🌐 [English](Troubleshooting-and-questions) · **Français**
+
 # 🛟 13. Dépannage et questions
 
 | Problème | Que faire |

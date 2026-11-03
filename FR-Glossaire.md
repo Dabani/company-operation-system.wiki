@@ -1,3 +1,5 @@
+> 🌐 [English](Glossary) · **Français**
+
 # 📖 14. Glossaire
 
 | Terme | Signification |
@@ -22,4 +24,4 @@
 | Suspendre | Empêcher un compte de se connecter sans le supprimer. |
 
 ---
-← [Dépannage et questions](FR-Depannage-et-questions)  |  [Accueil](FR-Home)  |  [Annexes](Annexes) →
+← [Dépannage et questions](FR-Depannage-et-questions)  |  [Accueil](FR-Home)  |  [Annexes](FR-Annexes) →

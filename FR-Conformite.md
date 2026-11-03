@@ -1,3 +1,5 @@
+> 🌐 [English](Compliance) · **Français**
+
 # 🛡️ 9. Conformité
 
 | En un coup d'œil | |

@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Annexes)
+
 # ⚡ Appendix A. Quick start by role
 
 | If you are... | Your first five minutes |

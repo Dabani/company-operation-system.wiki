@@ -1,3 +1,5 @@
+> 🌐 [English](Appendices) · **Français**
+
 # ⚡ Annexe A. Démarrage rapide par rôle
 
 | Si vous êtes... | Vos cinq premières minutes |

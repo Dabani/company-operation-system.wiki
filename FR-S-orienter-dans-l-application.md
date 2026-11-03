@@ -1,3 +1,5 @@
+> 🌐 [English](Finding-your-way-around) · **Français**
+
 # 🧭 3. S'orienter dans l'application
 
 | En un coup d'œil | |

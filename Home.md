@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Home)
+
 <p align="center">
   <img src="images/cover_banner.png" alt="COPS banner" width="100%">
 </p>

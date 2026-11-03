@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-A-propos-de-ce-manuel)
+
 # 📖 About this manual
 
 <div align="justify">

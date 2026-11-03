@@ -1,3 +1,5 @@
+> 🌐 [English](Controlled-files) · **Français**
+
 # 📁 6. Fichiers contrôlés
 
 | En un coup d'œil | |

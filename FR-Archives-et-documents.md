@@ -1,3 +1,5 @@
+> 🌐 [English](Archive-and-records) · **Français**
+
 # 🗄️ 8. Archives et documents
 
 | En un coup d'œil | |

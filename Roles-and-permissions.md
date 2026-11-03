@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Roles-et-permissions)
+
 # 🔑 4. Roles and permissions
 
 | At a glance | |

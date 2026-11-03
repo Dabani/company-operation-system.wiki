@@ -1,3 +1,5 @@
+> 🌐 [English](Using-COPS-safely) · **Français**
+
 # 🔒 12. Utiliser COPS en toute sécurité
 
 | En un coup d'œil | |

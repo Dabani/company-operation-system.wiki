@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Assistance)
+
 # 🎧 5. Service desk
 
 | At a glance | |

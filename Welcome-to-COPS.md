@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Bienvenue-dans-COPS)
+
 # ℹ️ 1. Welcome to COPS
 
 <div align="justify">

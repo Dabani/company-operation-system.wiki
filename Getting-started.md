@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Premiers-pas)
+
 # 🚀 2. Getting started
 
 | At a glance | |

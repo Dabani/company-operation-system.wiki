@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Glossaire)
+
 # 📖 14. Glossary
 
 | Term | Meaning |

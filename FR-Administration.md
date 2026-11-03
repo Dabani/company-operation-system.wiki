@@ -1,3 +1,5 @@
+> 🌐 [English](Administration) · **Français**
+
 # ⚙️ 11. Administration
 
 | En un coup d'œil | |

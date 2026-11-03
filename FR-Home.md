@@ -1,3 +1,5 @@
+> 🌐 [English](Home) · **Français**
+
 <p align="center">
   <img src="images-fr/cover_banner.png" alt="Bannière COPS" width="100%">
 </p>
@@ -35,4 +37,4 @@
 13. [Utiliser COPS en toute sécurité](FR-Utiliser-COPS-en-toute-securite)
 14. [Dépannage et questions](FR-Depannage-et-questions)
 15. [Glossaire](FR-Glossaire)
-16. [Annexes](Annexes)
+16. [Annexes](FR-Annexes)

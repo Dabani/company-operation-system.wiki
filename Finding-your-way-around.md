@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-S-orienter-dans-l-application)
+
 # 🧭 3. Finding your way around
 
 | At a glance | |

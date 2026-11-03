@@ -1,3 +1,5 @@
+> 🌐 [English](Reports) · **Français**
+
 # 📊 10. Rapports
 
 | En un coup d'œil | |

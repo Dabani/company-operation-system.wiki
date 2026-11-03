@@ -1,3 +1,5 @@
+> 🌐 **English** · [Français](FR-Infrastructure-IT)
+
 # 💻 7. IT infrastructure
 
 | At a glance | |
