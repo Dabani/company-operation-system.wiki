@@ -1,0 +1,20 @@
+**COPS User Manual**
+
+[🏠 Home](Home)
+
+- [About this manual](About-this-manual)
+- [Welcome to COPS](Welcome-to-COPS)
+- [Getting started](Getting-started)
+- [Finding your way around](Finding-your-way-around)
+- [Roles and permissions](Roles-and-permissions)
+- [Service desk](Service-desk)
+- [Controlled files](Controlled-files)
+- [IT infrastructure](IT-infrastructure)
+- [Archive and records](Archive-and-records)
+- [Compliance](Compliance)
+- [Reports](Reports)
+- [Administration](Administration)
+- [Using COPS safely](Using-COPS-safely)
+- [Troubleshooting and questions](Troubleshooting-and-questions)
+- [Glossary](Glossary)
+- [Appendices](Appendices)
